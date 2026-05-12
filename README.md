@@ -236,9 +236,3 @@ Rollback:
 ```bash
 alembic downgrade -1
 ```
-
----
-
-## License
-
-MIT
